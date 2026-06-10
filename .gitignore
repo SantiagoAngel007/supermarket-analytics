@@ -1,0 +1,25 @@
+# Base de datos SQLite (>100MB, excede el límite de GitHub)
+data/supermarket.db
+data/supermarket_original.db
+data/ingest_status.json
+
+# Archivos subidos en runtime
+DataSet/Transactions/uploaded.csv
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Claude Code (sesiones internas)
+.claude/
+
+# Archivos internos / presentación
+guion.md
+presentacion.html
